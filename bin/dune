@@ -1,0 +1,7 @@
+(executable
+ (public_name dbn-inspect)
+ (package dbn)
+ (name main)
+ (preprocess
+  (pps ppx_jane))
+ (libraries core core_unix.command_unix dbn zstandard))

@@ -1,0 +1,5 @@
+(library
+ (public_name dbn)
+ (preprocess
+  (pps ppx_jane))
+ (libraries core bigdecimal core_kernel.iobuf))

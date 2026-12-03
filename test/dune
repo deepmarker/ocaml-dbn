@@ -1,0 +1,6 @@
+(test
+ (name test_dbn)
+ (libraries bigdecimal core dbn alcotest zstandard)
+ (deps
+  (:test_files
+   (source_tree data))))
